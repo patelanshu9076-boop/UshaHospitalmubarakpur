@@ -1,0 +1,6 @@
+{
+  "name": "Usha Hospital",
+  "description": "Premium, responsive healthcare portal for Usha Hospital in Phulpur, Prayagraj. Offering 24/7 emergency care, specialized doctors, and online appointment bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
